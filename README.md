@@ -28,9 +28,13 @@ This repository documents my hands-on learning journey through **TryHackMe**. In
 
 ---
 
-## Up Next: Level 2 (Networking & OS Fundamentals)
-- [ ] What is Networking?
+## Level 2: Networking & OS Fundamentals (In Progress)
+
+- [x] **What is Networking?**
+  - **Focus:** Network Identification & Connectivity Basics
+  - **Key Takeaways:** Learned how devices identify and communicate across networks using **IP addresses** (logical routing) and **MAC addresses** (physical hardware IDs), and practiced testing device reachability using the `ping` (ICMP) command.
 - [ ] Intro to LAN
 - [ ] DNS in Detail
 - [ ] HTTP in Detail
 - [ ] Linux Fundamentals Part 1
+
