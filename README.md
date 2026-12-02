@@ -32,9 +32,15 @@ This repository documents my hands-on learning journey through **TryHackMe**. In
 
 - [x] **What is Networking?**
   - **Focus:** Network Identification & Connectivity Basics
-  - **Key Takeaways:** Learned how devices identify and communicate across networks using **IP addresses** (logical routing) and **MAC addresses** (physical hardware IDs), and practiced testing device reachability using the `ping` (ICMP) command.
-- [ ] Intro to LAN
-- [ ] DNS in Detail
-- [ ] HTTP in Detail
-- [ ] Linux Fundamentals Part 1
+  - **Key Takeaways:** Learned how devices identify and communicate across networks using IP addresses (logical routing) and MAC addresses (physical hardware IDs), and practiced testing device reachability using the `ping` (ICMP) command.
+
+- [x] **Intro to LAN**
+  - **Focus:** Local Network Topologies, Switching vs. Routing, Subnetting & Core Protocols
+  - **Key Takeaways:** Learned the differences between Star, Bus, and Ring topologies, how Layer 2 switches (MAC) and Layer 3 routers (IP) forward traffic, subnetting fundamentals (Network, Host, and Broadcast addresses), and how ARP and DHCP (DORA process) assign and resolve addresses on a local network.
+  - **Defensive Perspective:** Identified how local networks are vulnerable to ARP Spoofing/Poisoning and DHCP Starvation attacks, and why network segmentation and DHCP snooping are important.
+
+- [ ] **DNS in Detail**
+- [ ] **HTTP in Detail**
+- [ ] **Linux Fundamentals Part 1**
+
 
