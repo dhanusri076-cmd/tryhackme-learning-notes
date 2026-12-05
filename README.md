@@ -39,7 +39,11 @@ This repository documents my hands-on learning journey through **TryHackMe**. In
   - **Key Takeaways:** Learned the differences between Star, Bus, and Ring topologies, how Layer 2 switches (MAC) and Layer 3 routers (IP) forward traffic, subnetting fundamentals (Network, Host, and Broadcast addresses), and how ARP and DHCP (DORA process) assign and resolve addresses on a local network.
   - **Defensive Perspective:** Identified how local networks are vulnerable to ARP Spoofing/Poisoning and DHCP Starvation attacks, and why network segmentation and DHCP snooping are important.
 
-- [ ] **DNS in Detail**
+- [x] **DNS in Detail**
+  - **Focus:** Domain Name System Hierarchy, Record Types & Resolution Process
+  - **Key Takeaways:** Learned how human-readable domain names translate into IP addresses through recursive and authoritative DNS servers, and explored core DNS record types (`A`, `AAAA`, `CNAME`, `MX`, and `TXT`).
+  - **Defensive Perspective:** Understood how attackers abuse DNS via DNS Spoofing/Cache Poisoning to redirect users to malicious sites, and how DNS tunneling is used for covert command-and-control (C2) communication—highlighting the need for DNSSEC and DNS traffic monitoring.
+
 - [ ] **HTTP in Detail**
 - [ ] **Linux Fundamentals Part 1**
 
